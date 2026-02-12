@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "أرز", "price": 35, "category": "بقوليات", "stock": 50},
+  {"id": 2, "name": "زيت عباد الشمس", "price": 75, "category": "زيوت", "stock": 30},
+  {"id": 3, "name": "سكر", "price": 30, "category": "سكريات", "stock": 100},
+  {"id": 4, "name": "مكرونة", "price": 15, "category": "بقوليات", "stock": 80},
+  {"id": 5, "name": "شاي ليبتون", "price": 95, "category": "مشروبات", "stock": 40},
+  {"id": 6, "name": "لبن جهينة", "price": 42, "category": "ألبان", "stock": 25},
+  {"id": 7, "name": "جبنة دومتي", "price": 45, "category": "ألبان", "stock": 20},
+  {"id": 8, "name": "سمن جنة", "price": 60, "category": "سمن", "stock": 15},
+  {"id": 9, "name": "صلصة هاينز", "price": 25, "category": "معلبات", "stock": 45},
+  {"id": 10, "name": "فول مدمس", "price": 20, "category": "معلبات", "stock": 60}
+]
